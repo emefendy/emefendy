@@ -20,8 +20,8 @@ Hey! I'm Emilie. I study Computer Science and Physics at [Harvard](https://www.h
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**pic-data-manager**](https://github.com/emefendy/pic-data-manager) | Data platform for photonic chip design: FDTD simulations and lab measurements → DuckDB/Parquet/Zarr, a Streamlit dashboard, and a closed-loop Bayesian optimizer | Python, DuckDB, Streamlit |
-| [**CHW Central Search**](https://github.com/htong1/chwcentral-search) | Semantic search and a RAG chatbot over 3,600+ resources for 60,000+ community health workers, across four languages. Led a team of five. | PHP, WordPress, OpenAI embeddings, MySQL |
+| [**pic-data-manager**](https://github.com/emefendy/pic-data-manager) | Data platform for optimizing photonic chip design: FDTD simulations and lab measurements → DuckDB/Parquet/Zarr, a Streamlit dashboard, and a closed-loop Bayesian optimizer | Python, DuckDB, Streamlit |
+| [**CHW Central Search**](https://github.com/htong1/chwcentral-search) | Semantic search and a RAG chatbot over 3,600+ resources for 60,000+ community health workers, across four languages. | PHP, WordPress, OpenAI embeddings, MySQL |
 | [**Granson AI**](https://github.com/saranyasingh/t4sg-c4p-2026) | Desktop assistant for first-time computer users at Computers 4 People: screen-aware chat, voice, and tutorials that find buttons on any layout with Claude computer use | Electron, Next.js, React |
 | [**412 Food Rescue**](https://412foodrescue.org/) | Translated the Food Rescue Hero volunteer app into Spanish and French (818 keys across 50+ feature areas) | Angular, ngx-translate |
 
