@@ -1,4 +1,4 @@
-# Hello, World!
+# Welcome!
 
 Hey! I'm Emilie. I study Computer Science and Physics at [Harvard](https://www.harvard.edu), and I'm super excited about multi-agent systems: getting lots of AI agents to debate, trade, and work together until the group is smarter than any one of them. Glad you stopped by, poke around!
 
