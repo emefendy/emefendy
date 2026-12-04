@@ -1,20 +1,20 @@
-# Hi, I'm Emilie 👋
+# Hello, World!
 
-I study Computer Science and Physics at [Harvard](https://www.harvard.edu) (A.B., with a concurrent S.M. in CS) and like building software that real people use, from search tools for community health workers to data platforms for photonic chips. Take a look around!
+Hey! I'm Emilie. I study Computer Science and Physics at [Harvard](https://www.harvard.edu), and I'm super excited about multi-agent systems: getting lots of AI agents to debate, trade, and work together until the group is smarter than any one of them. Glad you stopped by, poke around!
 
-## What I'm up to
+## What I've been up to
 
-> [School](https://seas.harvard.edu/computer-science): Working toward an A.B. in CS and Physics with a concurrent S.M. in Computer Science.
+> [Du Lab](https://kempnerinstitute.harvard.edu/people/our-people/yilun-du/): I'm a multi-agent intelligence researcher in Yilun Du's lab at Harvard's Kempner Institute. I'm digging into how multi-agent debate and prompting strategies like verification, self-consistency, and scratchpads can help agents get better at few-shot learning. I also work on Economy of Minds, where agents coordinate like a market: they bid for the right to act, pay each other, and build up wealth from rewards, and nobody has to hand-design who does what.
 
-> [Harvard Tech for Social Good](https://github.com/hcs-t4sg): As a Senior Software Engineer on the executive board, I've worked on 3 projects and currently lead two cohorts of students. The lecture demos I teach from live in [T4SG-Exploration-F26](https://github.com/emefendy/T4SG-Exploration-F26).
+> [School](https://seas.harvard.edu/computer-science): I'm doing CS and Physics for my A.B. plus a concurrent master's in CS. This spring I'm taking Agents & Multi-Agent Systems, Deep Learning, and Reinforcement Learning.
 
-> [QuEra Computing](https://www.quera.com) (summer 2026): Built a data pipeline (Azure Data Lake + Postgres) and dashboard for photonics testbed data, and trained research agents against custom evals.
+> [QuEra Computing](https://www.quera.com) (summer 2026): I worked with Anthropic to beta test a new Model Hardware Standard (not yet public) in our lab for autonomous agentic research. My main project was a multi-agent harness: three specialized, self-improving agents (data, analysis, and simulation) working together, with skills logging, validation benchmarks, knowledge graphs, and held-out evals to keep them from regressing. I also built the multiphysics data pipeline that lets the agents ingest and clean lab data on their own.
 
-> [Mercor](https://www.mercor.com): Ran eval-design trainings for 100+ domain experts and raised the share of submissions passing frontier-lab benchmarks from 41% to 85%.
+> [Mercor](https://www.mercor.com): I built Python testing infrastructure that automated benchmark validation and tracked regressions across agent versions, and worked with 100+ domain experts around the world on execution traces and eval criteria. Along the way, the share of submissions passing frontier-lab benchmarks went from 41% to 85%.
 
-> [Personal Projects](https://emilieefendy.com): On the side I've built a [daily index of cloud GPU prices](https://github.com/emefendy/compute-price-indices), a [data platform for photonic chip design](https://github.com/emefendy/pic-data-manager), and [my website](https://github.com/emefendy/emilieefendy-site), a pixel-art campus you can walk around (press ⌘K to search).
+> [Harvard Tech for Social Good](https://github.com/hcs-t4sg): I've worked on three projects here, sit on the exec board, and run weekly workshops for incoming engineers on software engineering, system architecture, and UX. My lecture demos live in [T4SG-Exploration-F26](https://github.com/emefendy/T4SG-Exploration-F26) if you want to follow along.
 
-> [Say hi](mailto:eefendy@college.harvard.edu): If any of this overlaps with what you're working on, I'd love to hear from you!
+> [Say hi](mailto:eefendy@college.harvard.edu): If you're working on multi-agent systems (or anything else here), I'd love to hear from you!
 
 ## Things I've built
 
@@ -24,7 +24,6 @@ I study Computer Science and Physics at [Harvard](https://www.harvard.edu) (A.B.
 | [**Granson AI**](https://github.com/saranyasingh/t4sg-c4p-2026) | Desktop assistant for first-time computer users at Computers 4 People: screen-aware chat, voice, and tutorials that find buttons on any layout with Claude computer use | Electron, Next.js, React |
 | [**pic-data-manager**](https://github.com/emefendy/pic-data-manager) | Data platform for photonic chip design: FDTD simulations and lab measurements → DuckDB/Parquet/Zarr, a Streamlit dashboard, and a closed-loop Bayesian optimizer | Python, DuckDB, Streamlit |
 | [**compute-price-indices**](https://github.com/emefendy/compute-price-indices) | Daily dataset and price index of public cloud GPU prices across AWS, Azure and GCP, normalized to $/GPU-hour | Python, GitHub Actions |
-| [**emilieefendy-site**](https://github.com/emefendy/emilieefendy-site) | My site: an animated pixel-art campus with a ⌘K command palette, tested and deployed on every push | React, TypeScript, Canvas |
 | [**412 Food Rescue**](https://412foodrescue.org/) | Translated the Food Rescue Hero volunteer app into Spanish and French (818 keys across 50+ feature areas) | Angular, ngx-translate |
 
 ## Skills
