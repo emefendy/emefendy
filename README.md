@@ -10,7 +10,7 @@ Hey! I'm Emilie. I study Computer Science and Physics at [Harvard](https://www.h
 
 > [QuEra Computing](https://www.quera.com) (summer 2026): I worked with Anthropic to beta test a new Model Hardware Standard (not yet public) in our lab for autonomous agentic research. My main project was a multi-agent harness: three specialized, self-improving agents (data, analysis, and simulation) working together, with skills logging, validation benchmarks, knowledge graphs, and held-out evals to keep them from regressing. I also built the multiphysics data pipeline that lets the agents ingest and clean lab data on their own.
 
-> [Mercor](https://www.mercor.com): I built Python testing infrastructure that automated benchmark validation and tracked regressions across agent versions, and coordinated 100+ domain experts around the world. I also led internal trainings on how to write good evals and how to analyze trajectories, which roughly doubled the share of submissions passing benchmarks for our frontier-lab clients.
+> [Mercor](https://www.mercor.com): Worked on agent evaluation for frontier AI lab clients: coordinated 100+ domain experts, trained them in eval design and trajectory analysis, and helped build a simulated enterprise environment in which AI agents operate.
 
 > [Harvard Tech for Social Good](https://github.com/hcs-t4sg): I've worked on three projects here, sit on the exec board, and run weekly workshops for incoming engineers on software engineering, system architecture, and UX.
 
