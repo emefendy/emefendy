@@ -6,24 +6,23 @@ Hey! I'm Emilie. I study Computer Science and Physics at [Harvard](https://www.h
 
 > [Du Lab](https://kempnerinstitute.harvard.edu/people/our-people/yilun-du/): I'm a multi-agent intelligence researcher in Yilun Du's lab at Harvard's Kempner Institute. I'm digging into how multi-agent debate and prompting strategies like verification, self-consistency, and scratchpads can help agents get better at few-shot learning. I also work on Economy of Minds, where agents coordinate like a market: they bid for the right to act, pay each other, and build up wealth from rewards, and nobody has to hand-design who does what.
 
-> [School](https://seas.harvard.edu/computer-science): I'm doing CS and Physics for my A.B. plus a concurrent master's in CS. This spring I'm taking Agents & Multi-Agent Systems, Deep Learning, and Reinforcement Learning.
+> [School](https://seas.harvard.edu/computer-science): I'm doing CS and Physics for my A.B. plus a concurrent master's in CS. I've taken Machine Learning at MIT, Systems Programming & Machine Organization, and Algorithms & Limitations, and this upcoming spring I'm taking Agents & Multi-Agent Systems, Deep Learning, and Reinforcement Learning.
 
 > [QuEra Computing](https://www.quera.com) (summer 2026): I worked with Anthropic to beta test a new Model Hardware Standard (not yet public) in our lab for autonomous agentic research. My main project was a multi-agent harness: three specialized, self-improving agents (data, analysis, and simulation) working together, with skills logging, validation benchmarks, knowledge graphs, and held-out evals to keep them from regressing. I also built the multiphysics data pipeline that lets the agents ingest and clean lab data on their own.
 
-> [Mercor](https://www.mercor.com): I built Python testing infrastructure that automated benchmark validation and tracked regressions across agent versions, and worked with 100+ domain experts around the world on execution traces and eval criteria. Along the way, the share of submissions passing frontier-lab benchmarks went from 41% to 85%.
+> [Mercor](https://www.mercor.com): I built Python testing infrastructure that automated benchmark validation and tracked regressions across agent versions, and coordinated 100+ domain experts around the world. I also led internal trainings on how to write good evals and how to analyze trajectories, which roughly doubled the share of submissions passing benchmarks for our frontier-lab clients.
 
-> [Harvard Tech for Social Good](https://github.com/hcs-t4sg): I've worked on three projects here, sit on the exec board, and run weekly workshops for incoming engineers on software engineering, system architecture, and UX. My lecture demos live in [T4SG-Exploration-F26](https://github.com/emefendy/T4SG-Exploration-F26) if you want to follow along.
+> [Harvard Tech for Social Good](https://github.com/hcs-t4sg): I've worked on three projects here, sit on the exec board, and run weekly workshops for incoming engineers on software engineering, system architecture, and UX.
 
-> [Say hi](mailto:eefendy@college.harvard.edu): If you're working on multi-agent systems (or anything else here), I'd love to hear from you!
+> [Say hi](mailto:eefendy@college.harvard.edu): If you're working on multi-agent systems (or anything else here) or passionate about software for nonprofits, I'd love to hear from you!
 
 ## Things I've built
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**pic-data-manager**](https://github.com/emefendy/pic-data-manager) | Data platform for photonic chip design: FDTD simulations and lab measurements → DuckDB/Parquet/Zarr, a Streamlit dashboard, and a closed-loop Bayesian optimizer | Python, DuckDB, Streamlit |
 | [**CHW Central Search**](https://github.com/htong1/chwcentral-search) | Semantic search and a RAG chatbot over 3,600+ resources for 60,000+ community health workers, across four languages. Led a team of five. | PHP, WordPress, OpenAI embeddings, MySQL |
 | [**Granson AI**](https://github.com/saranyasingh/t4sg-c4p-2026) | Desktop assistant for first-time computer users at Computers 4 People: screen-aware chat, voice, and tutorials that find buttons on any layout with Claude computer use | Electron, Next.js, React |
-| [**pic-data-manager**](https://github.com/emefendy/pic-data-manager) | Data platform for photonic chip design: FDTD simulations and lab measurements → DuckDB/Parquet/Zarr, a Streamlit dashboard, and a closed-loop Bayesian optimizer | Python, DuckDB, Streamlit |
-| [**compute-price-indices**](https://github.com/emefendy/compute-price-indices) | Daily dataset and price index of public cloud GPU prices across AWS, Azure and GCP, normalized to $/GPU-hour | Python, GitHub Actions |
 | [**412 Food Rescue**](https://412foodrescue.org/) | Translated the Food Rescue Hero volunteer app into Spanish and French (818 keys across 50+ feature areas) | Angular, ngx-translate |
 
 ## Skills
